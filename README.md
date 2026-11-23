@@ -1,14 +1,16 @@
 # NKUCS.ICU
 
-> 主页更新于 2025/9/3 0:00
+> **NKUCS.ICU 网站停运公告**
 >
-> **1. 长期招募网站维护者，要求为计网学生或毕业生。有任何想法、及需要贡献素材等均可联系[网站管理员邮箱](mailto:emanual20@foxmail.com)详谈。**
+> 因 `nkucs.icu` 域名到期，公开募集的经费不足以支付续费费用，我们决定不再续费。**NKUCS.ICU 网站将于 2026 年 11 月 28 日起停止运营。**
 >
-> **2. 因ICU涉及域名续费等开销，根据[意见征集issue](https://github.com/NKUCS-ICU/NKUCS.ICU/issues/323) 的结果，[长期赞助通道](https://github.com/NKUCS-ICU/NKUCS.ICU/issues/324)已开启。赞助金额专用于续费域名开支，超出续费域名开支部分的赞助金额以ICU团队名义直接捐赠腾讯公益。**
+> 网站停运后，相关 GitHub 仓库仍将保持公开。课程资料、经验分享和历史讨论仍可通过 [NKUCS.ICU GitHub 仓库](https://github.com/NKUCS-ICU/NKUCS.ICU)查阅。
 >
-> <img src="https://github.com/user-attachments/assets/5131e8c9-8689-4e03-b744-0816a4bff5bd" alt="赞助二维码" width="150" />
->
-> 希望朋友们都不要进ICU。
+> 感谢每一位分享经验、整理资料和支持过本站的同学。
+
+**赞助二维码**
+
+<img src="https://github.com/user-attachments/assets/5131e8c9-8689-4e03-b744-0816a4bff5bd" alt="赞助二维码" width="150" />
 
 ## 最近更新页面
 
